@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dreamy Change</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="game">
+
+    <!-- 게임 제목 -->
+    <header class="game-header">
+      <p class="game-label">DRESS-UP WEB GAME</p>
+      <h1>Dreamy Change</h1>
+      <p>오늘 밤, 꿈속의 나로 체인지</p>
+    </header>
+
+    <!-- 게임 본체 -->
+    <section class="game-container">
+
+      <!-- 캐릭터 화면 -->
+      <section class="character-panel">
+        <div class="character-stage" id="characterStage">
+
+            <img
+            id="characterImage"
+            class="character-image"
+            src="assets/body/character-concept-v1.png"
+            alt="드리미 기본 캐릭터"
+          >
+
+        </div>
+      </section>
+
+      <!-- 옷장 -->
+      <section class="wardrobe-panel">
+
+        <!-- 카테고리 -->
+        <nav class="category-list" aria-label="꾸미기 카테고리">
+          <button class="category-button active" data-category="hair">
+            Hair
+          </button>
+
+          <button class="category-button" data-category="outfit">
+            Outfit
+          </button>
+
+          <button class="category-button" data-category="accessory">
+            Accessory
+          </button>
+
+          <button class="category-button" data-category="friend">
+            Friend
+          </button>
+
+          <button class="category-button" data-category="background">
+            Background
+          </button>
+        </nav>
+
+        <!-- 아이템 목록 -->
+        <div class="item-list" id="itemList">
+            <button
+              class="item-button selected"
+              data-image="assets/body/character-concept-v1.png"
+            >
+              Basic
+            </button>
+          
+            <button
+              class="item-button"
+              data-image="assets/outfits/outfit-blue-pajama.png"
+            >
+              Blue Pajama
+            </button>
+          </div>
+
+        <!-- 기능 버튼 -->
+        <div class="control-list">
+          <button id="randomButton">Random</button>
+          <button id="resetButton">Reset</button>
+          <button id="saveButton">Save My Dream</button>
+        </div>
+
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
